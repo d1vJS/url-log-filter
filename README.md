@@ -27,7 +27,7 @@ No external dependencies — uses only the Python standard library.
 ## Usage
 
 ```bash
-python url_log_filter.py
+python url-searcher.py
 ```
 
 1. A file picker will open — choose the log/text file to search.
